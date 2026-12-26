@@ -1,0 +1,23 @@
+{
+  "monthly_report": {
+    "title": "Monthly report",
+    "description": "Demo: combines three branch files into one report.",
+    "steps": [
+      {
+        "name": "Check files",
+        "module": "check_files",
+        "overview": "Checks that the three branch files are in samples/input."
+      },
+      {
+        "name": "Merge lists",
+        "module": "merge_lists",
+        "overview": "Joins them into samples/output/merged.csv."
+      },
+      {
+        "name": "Build report",
+        "module": "build_report",
+        "overview": "Adds up each branch and writes samples/output/report.csv."
+      }
+    ]
+  }
+}

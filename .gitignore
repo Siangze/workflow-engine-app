@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build output
+build/
+dist/
+*.spec
+
+# Portable Python kept next to the app
+WPy*/
+
+# Settings for this PC, and files the app or demo creates
+configs/global_config.json
+configs/*.tmp
+configs/*.broken
+samples/output/
+
+# Editors and Windows
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
