@@ -86,7 +86,7 @@ This opens and closes a few windows and takes about 20 seconds.
 
 - Windows only.
 - One workflow runs at a time, one step after another.
-- Closing the app ends the script that is running, after asking first.
+- If a script is still running when you close the app, it asks for confirmation first. Choosing Yes ends the script.
 
 ## Licence
 
